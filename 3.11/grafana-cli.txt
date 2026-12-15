@@ -1,0 +1,1 @@
+[{"id":1,"uid":"dg7cvpxk901dsc","name":"","login":"admin","email":"admin@localhost","role":"","avatarUrl":"/avatar/7ba684f146c9445720e4b9a8d6ed775de4804bc2dbe01fb6490b8cce05db9f43","isAdmin":true,"isDisabled":false,"isProvisioned":false,"lastSeenAt":"2026-12-15T15:01:04Z","lastSeenAtAge":"\u003c 1 minute","authLabels":[],"created":"2026-12-15T14:41:41Z"}]
