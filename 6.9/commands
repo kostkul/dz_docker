@@ -1,0 +1,37 @@
+docker run -d --name postgresql -e POSTGRES_PASSWORD=123 -e PGDATA=/data/pg -v /home/vasa/data:/data/pg postgres
+ec574a2705b386ce4cb9dad7c3ce19006cbb3a9fcad1679f8643e57930639952
+ls -la /home/vasa/data
+alaricode@server-demo:~/dz-docker/6.9$ sudo ls -la /home/vasa/data
+[sudo: authenticate] Password:
+total 156
+drwx------ 19 999  root             4096 Dec 20 11:01 .
+drwxr-xr-x  3 root root             4096 Dec 20 10:42 ..
+-rw-------  1 999  systemd-journal     3 Dec 20 11:01 PG_VERSION
+drwx------  5 999  systemd-journal  4096 Dec 20 11:01 base
+drwx------  2 999  systemd-journal  4096 Dec 20 11:03 global
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_commit_ts
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_dynshmem
+-rw-------  1 999  systemd-journal  5742 Dec 20 11:01 pg_hba.conf
+-rw-------  1 999  systemd-journal   194 Dec 20 11:01 pg_hosts.conf
+-rw-------  1 999  systemd-journal  2681 Dec 20 11:01 pg_ident.conf
+drwx------  4 999  systemd-journal  4096 Dec 20 11:01 pg_logical
+drwx------  4 999  systemd-journal  4096 Dec 20 11:01 pg_multixact
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_notify
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_replslot
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_serial
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_snapshots
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_stat
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_stat_tmp
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_subtrans
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_tblspc
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_twophase
+drwx------  4 999  systemd-journal  4096 Dec 20 11:01 pg_wal
+drwx------  2 999  systemd-journal  4096 Dec 20 11:01 pg_xact
+-rw-------  1 999  systemd-journal    88 Dec 20 11:01 postgresql.auto.conf
+-rw-------  1 999  systemd-journal 46151 Dec 20 11:01 postgresql.conf
+-rw-------  1 999  systemd-journal    36 Dec 20 11:01 postmaster.opts
+-rw-------  1 999  systemd-journal    78 Dec 20 11:01 postmaster.pid
+alaricode@server-demo:~/dz-docker/6.9$ docker rm -f postgresql
+sudo mkdir -p /home/newpath
+sudo mv /home/vasa/data /home/newpath/data
+docker run -d --name postgresql-new -e POSTGRES_PASSWORD=123 -e PGDATA=/data/pg -v /home/newpath/data:/data/pg postgres
