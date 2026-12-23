@@ -1,0 +1,1 @@
+docker run -d --name=expose-test -p 8081:80 expose:latest
